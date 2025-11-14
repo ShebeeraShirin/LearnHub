@@ -33,7 +33,6 @@ function Login() {
           onChange={(e) => setEmail(e.target.value)}
           className="w-full mb-3 border p-2 rounded"
         />
-
         <input
           type="password"
           placeholder="Password"
